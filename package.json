@@ -1,0 +1,30 @@
+{
+  "name": "identity-guard",
+  "version": "0.1.0",
+  "description": "A defense-in-depth pattern that lets an LLM fill content while making it structurally impossible to alter the non-negotiable: identity (name, positioning, brand line) and wording (required phrases, banned terms).",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "llm",
+    "ai",
+    "guardrails",
+    "zod",
+    "structured-output",
+    "content-pipeline"
+  ],
+  "engines": {
+    "node": ">=22.6.0"
+  },
+  "scripts": {
+    "demo": "node src/demo.ts",
+    "test": "node --test \"test/**/*.test.ts\"",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}
